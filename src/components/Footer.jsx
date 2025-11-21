@@ -8,7 +8,7 @@ const Footer = () => {
         
         {/* Logo + tagline */}
         <div>
-          <h2 className="text-3xl font-bold mb-3">Scooby</h2>
+          <h2 className="text-3xl font-bold mb-3">Mr Paws</h2>
           <p className="text-sm text-[#e6d9cd]">
             Your pet's second-best friend (after you!). We provide top-notch care, grooming, food & more.
           </p>

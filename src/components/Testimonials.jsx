@@ -5,7 +5,7 @@ const testimonials = [
   {
     name: "Anjali Sharma",
     feedback:
-      "Scooby is a blessing! My dog loves their grooming service, and I've never seen him so excited for a bath. Highly recommended!",
+      "Mr Paws is a blessing! My dog loves their grooming service, and I've never seen him so excited for a bath. Highly recommended!",
   },
   {
     name: "Rahul Desai",
@@ -31,7 +31,7 @@ const Testimonials = () => {
         What Pet Parents Say
       </h2>
       <p className="text-center text-[#7c5a3b] max-w-2xl mx-auto mb-16 text-[17px]">
-        Real stories from happy customers who've experienced the Scooby
+        Real stories from happy customers who've experienced the Mr Paws
         difference.
       </p>
 

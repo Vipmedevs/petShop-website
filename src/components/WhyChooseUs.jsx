@@ -28,10 +28,10 @@ const WhyChooseUs = () => {
   return (
     <section className="bg-gradient-to-b from-[#f3eae3] to-[#fefaf6] py-20 px-6 md:px-14">
       <h2 className="text-4xl font-bold text-center text-[#5A3B1F] mb-4">
-        Why Choose Scooby?
+        Why Choose Mr Paws?
       </h2>
       <p className="text-center text-[#7c5a3b] max-w-2xl mx-auto mb-16 text-[17px]">
-        At Scooby, we go beyond just pet care — we build relationships. Here's what makes us different (and your pet's favorite).
+        At Mr Paws, we go beyond just pet care — we build relationships. Here's what makes us different (and your pet's favorite).
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">

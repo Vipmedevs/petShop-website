@@ -26,7 +26,7 @@ const Navbar = () => {
           <span className="bg-[#e2c6aa] p-2 rounded-full">
             <FaPaw />
           </span>
-          <span>Scooby</span>
+          <span>Mr Paws</span>
         </div>
 
         {/* Desktop Menu */}

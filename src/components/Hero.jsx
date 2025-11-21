@@ -7,7 +7,7 @@ const Hero = () => {
       {/* Left Content */}
       <div className="flex-1">
         <p className="text-sm text-[#d1733d] font-medium mb-2 border-l-4 border-[#d1733d] pl-2">
-          Trusted Pet Care, Tailored With Love
+        Expert care & Endless love .
         </p>
         <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-[#1e1e1e]">
           Your <span className="text-[#ff7d4e]">Pet</span> Deserves <br /> The

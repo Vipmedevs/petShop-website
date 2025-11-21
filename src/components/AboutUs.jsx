@@ -8,10 +8,10 @@ const AboutUs = () => {
         {/* Text Section */}
         <div className="flex-1">
           <h2 className="text-4xl font-bold text-[#5A3B1F] mb-6">
-            About Scooby
+            About Mr Paws
           </h2>
           <p className="text-[#6b4a2e] text-lg leading-relaxed mb-4">
-            At <span className="font-semibold">Scooby</span>, we believe that
+            At <span className="font-semibold">Mr Paws</span>, we believe that
             pets aren't just animals — they're family. That's why we built a
             platform that delivers trusted, loving, and professional pet care
             services to your doorstep.

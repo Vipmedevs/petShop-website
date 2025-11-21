@@ -3,7 +3,7 @@ import { FaChevronDown, FaChevronUp } from "react-icons/fa";
 
 const faqs = [
   {
-    question: "Is Scooby available in all cities?",
+    question: "Is Mr Paws available in all cities?",
     answer:
       "Currently, we are available in major metro cities across India. We're expanding rapidly — stay tuned!",
   },
