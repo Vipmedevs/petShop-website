@@ -26,7 +26,7 @@ const reasons = [
 
 const WhyChooseUs = () => {
   return (
-    <section className="bg-gradient-to-b from-[#f3eae3] to-[#fefaf6] py-20 px-6 md:px-14">
+    <section className="bg-gradient-to-b from-[#f3e8d2] to-[#fefaf6] py-20 px-6 md:px-14">
       <h2 className="text-4xl font-bold text-center text-[#5A3B1F] mb-4">
         Why Choose Mr Paws?
       </h2>

@@ -19,7 +19,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className="bg-white shadow-md px-6 py-4 lg:px-20">
+    <header className="bg-[#f6f6f6] shadow-md px-6 py-4 lg:px-20">
       <div className="flex justify-between items-center">
         {/* Logo */}
         <div className="flex items-center gap-2 text-[#5c3a1e] font-bold text-2xl">

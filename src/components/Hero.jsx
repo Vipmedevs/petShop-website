@@ -1,9 +1,9 @@
 import React from "react";
 import heroImg from "../assets/hero.jpg"; // 👈 apna image import kar lena
-
+import pet from '../assets/pet.jpeg'
 const Hero = () => {
   return (
-    <section className="bg-[#fff9f6] py-16 px-6 lg:px-20 flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+    <section className="bg-[#bee3e0] py-16 px-6 lg:px-20 flex flex-col-reverse md:flex-row items-center justify-between gap-10">
       {/* Left Content */}
       <div className="flex-1">
         <p className="text-sm text-[#d1733d] font-medium mb-2 border-l-4 border-[#d1733d] pl-2">
@@ -15,17 +15,17 @@ const Hero = () => {
         </h1>
         <div className="mt-8 flex gap-4">
           <button className="bg-[#ff7d4e] text-white px-3.5 md:px-6 py-3 rounded-lg font-semibold shadow hover:bg-[#e46637] transition">
-            Make a Reservation
+           <a href="tel:+917993479696">Contact Us</a>
           </button>
           <button className="bg-[#1e1e1e] text-white px-3.5 md:px-6 py-3 rounded-lg font-semibold shadow hover:bg-[#333] transition">
-            About More
+            <a href="/">About More</a>
           </button>
         </div>
       </div>
 
       {/* Right Image */}
       <div className="w-full md:w-2/5">
-        <img src={heroImg} alt="Dog" className=" rounded-full" />
+        <img src={pet} alt="Dog" className=" rounded-full" />
       </div>
     </section>
   );

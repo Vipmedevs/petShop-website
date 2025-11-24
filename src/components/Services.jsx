@@ -15,7 +15,7 @@ const petServices = [
   },
   {
     icon: <GiDogBowl size={40} />,
-    title: "Pet Food Delivery",
+    title: "Pet Food & Accessories",
     desc: "Nutritious food & treats delivered to your doorstep.",
   },
   {
@@ -37,11 +37,11 @@ const petServices = [
 
 const Services = () => {
   return (
-    <section className="py-16 px-6 md:px-14 bg-[#f5eee6]">
-      <h2 className="text-3xl font-bold text-center text-[#6B4226] mb-4">
+    <section className="py-16 px-6 md:px-14 bg-[#bfdcef]">
+      <h2 className="text-3xl font-bold text-center text-[#1e1e1e] mb-4">
         Our Pet Services
       </h2>
-      <p className="text-center text-[#8d674a] max-w-xl mx-auto mb-12">
+      <p className="text-center text-[#1e1e1e] max-w-xl mx-auto mb-12">
         We care for your pets like family. Explore our range of trusted pet care services designed for their happiness & your peace of mind.
       </p>
 
@@ -49,7 +49,7 @@ const Services = () => {
         {petServices.map((service, index) => (
           <div
             key={index}
-            className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300 border border-[#e0d3c0]"
+            className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-none"
           >
             <div className="text-[#A0522D] mb-4">{service.icon}</div>
             <h3 className="text-xl font-semibold text-[#6B4226] mb-2">
